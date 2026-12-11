@@ -1,0 +1,35 @@
+{
+  "workspacePanelIconSize": "TILES",
+  "workspacePanelSortType": "CREATED",
+  "workspacePanelSortAscending": true,
+  "projectBrowserState": {
+    "expandedPaths": [
+      "[, mellocraft winter 26]",
+      "[, mellocraft winter 26, Resources (Gradle)]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\lang]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds\\mob]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds\\mob, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\sounds\\mob\\wolf]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\textures]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\textures, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\textures\\block]",
+      "[, mellocraft winter 26, Resources (Gradle), C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\textures, C:\\Users\\alexb\\MCreatorWorkspaces\\mellocraft_winter_26\\src\\main\\assets\\minecraft\\textures\\item]"
+    ]
+  },
+  "leftDockState": {
+    "expandedDock": "project_browser",
+    "dockSizes": {
+      "project_browser": 280,
+      "local_history": 280
+    }
+  },
+  "rightDockState": {
+    "dockSizes": {}
+  },
+  "bottomDockState": {
+    "dockSizes": {
+      "console": 300
+    }
+  }
+}
