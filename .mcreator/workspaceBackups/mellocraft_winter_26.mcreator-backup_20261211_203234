@@ -21,7 +21,7 @@
     "modName": "mellocraft winter 26",
     "version": "1.0.0",
     "description": "mellocraft winter 26",
-    "author": "MCreator",
+    "author": "alex",
     "websiteURL": "https://mcreator.net",
     "license": "Not specified",
     "serverSideOnly": false,
@@ -30,6 +30,7 @@
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "resourcepack-26.3.x",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "net.mcreator.mellocraftwinter"
   },
   "mcreatorVersion": 202600349611
