@@ -1,0 +1,11 @@
+/kill
+/time set 0
+/kill @e[type=minecraft:zombie]
+/playsound minecraft:entity.wolf.ambient
+/playsound minecraft:entity.wolf.ambient1
+/playsound minecraft:entity.wolf.ambient2
+/playsound minecraft:entity.wolf.ambient3
+/playsound minecraft:entity.wolf.ambient
+/playsound minecraft:entity.wolf.ambient.1
+/playsound minecraft:entity.wolf.classic.panting
+/playsound minecraft:entity.wolf.big.bark1

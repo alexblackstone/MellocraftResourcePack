@@ -1,0 +1,44 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:birch_door": 1,
+      "minecraft:loom": 1,
+      "minecraft:birch_trapdoor": 1,
+      "minecraft:white_banner": 3,
+      "minecraft:birch_log": 1,
+      "minecraft:birch_button": 2,
+      "minecraft:birch_planks": 1,
+      "minecraft:crafting_table": 1,
+      "minecraft:birch_pressure_plate": 32,
+      "minecraft:cow_spawn_egg": 1,
+      "minecraft:coal_block": 1,
+      "minecraft:cat_spawn_egg": 1,
+      "minecraft:zombie_spawn_egg": 8,
+      "minecraft:wolf_spawn_egg": 3
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 11,
+      "minecraft:time_since_rest": 32036,
+      "minecraft:walk_one_cm": 30369,
+      "minecraft:leave_game": 8,
+      "minecraft:damage_dealt": 31,
+      "minecraft:play_time": 26415,
+      "minecraft:jump": 224,
+      "minecraft:time_since_death": 15992,
+      "minecraft:sprint_one_cm": 34093,
+      "minecraft:total_world_time": 81481,
+      "minecraft:fly_one_cm": 59653,
+      "minecraft:crouch_one_cm": 1302,
+      "minecraft:sneak_time": 459,
+      "minecraft:deaths": 3,
+      "minecraft:interact_with_loom": 8
+    },
+    "minecraft:crafted": {
+      "minecraft:shield": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:bordure_indented_banner_pattern": 1
+    }
+  },
+  "DataVersion": 5023
+}
